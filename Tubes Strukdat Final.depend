@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1798463616 source:c:\semester 3\praktikum struktur data\tubes strukdat final\main.cpp
+	"mll.h"
+	<iostream>
+	<string>
+	<cstdlib>
+
+1798463976 c:\semester 3\praktikum struktur data\tubes strukdat final\mll.h
+	<iostream>
+	<string>
+
+1798464555 source:c:\semester 3\praktikum struktur data\tubes strukdat final\mll.cpp
+	"mll.h"
+	<iostream>
+	<string>
+	<cstdlib>
+
